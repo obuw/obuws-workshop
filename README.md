@@ -1,4 +1,4 @@
-# OVPUB
+# Obuw's Workshop
 
 A collection of public projects, tools, mods and experiments. Each project lives in its own folder, with its own documentation and compatibility notes.
 
