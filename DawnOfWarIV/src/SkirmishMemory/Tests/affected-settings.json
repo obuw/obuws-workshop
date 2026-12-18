@@ -1,0 +1,33 @@
+{
+  "Version": 1,
+  "Scenario": "synthetic_regression_map",
+  "Slots": [
+    {
+      "Local": true,
+      "Cpu": false,
+      "Faction": 2,
+      "Difficulty": 2,
+      "Team": 1,
+      "Heroes": [
+        "hero_player"
+      ]
+    },
+    {
+      "Local": false,
+      "Cpu": true,
+      "Faction": 4,
+      "Difficulty": 1,
+      "Team": 2,
+      "Heroes": [
+        "hero_cpu"
+      ]
+    }
+  ],
+  "Modifiers": {
+    "TimeLimit": 3.530644e-39,
+    "VictoryPointsThreshold": 3.530644e-39
+  },
+  "Switches": {
+    "FogOfWar": false
+  }
+}

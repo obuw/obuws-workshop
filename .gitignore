@@ -1,0 +1,19 @@
+# Build products, downloaded dependencies and local settings
+**/bin/
+**/obj/
+**/artifacts/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+*.pdb
+*.dll
+!DawnOfWarIV/releases/current/BepInEx/plugins/*/*.dll
+.env
+.env.*
+!.env.example
+GameAssembly.dll
+interop/
+packages/
+local.settings.*

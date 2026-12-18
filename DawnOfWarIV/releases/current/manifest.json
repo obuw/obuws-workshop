@@ -1,0 +1,34 @@
+{
+  "gameBuild": "6938.118397",
+  "gameAssemblySha256": "0106D97FE3C7739F14E26BCB5D4703AD03FABD4F81A66C43904F6BF9B6C25CE8",
+  "license": "WTFPL-2.0",
+  "mods": [
+    {
+      "name": "AutoUpgrade",
+      "version": "0.1.7",
+      "path": "BepInEx/plugins/AutoUpgrade/AutoUpgrade.dll",
+      "sha256": "2bca53932cde78ed343b5423a113936e3e2881a2bedea58e7f1d853d815e464b"
+    },
+    {
+      "name": "SkirmishMemory",
+      "version": "0.1.1",
+      "path": "BepInEx/plugins/SkirmishMemory/SkirmishMemory.dll",
+      "sha256": "83065b583e35a03cb325b2f1a3731a8a05b937b51be713c7fe83a2fdf7be0ee4"
+    },
+    {
+      "name": "UpgradeAvailable",
+      "version": "0.1.2",
+      "path": "BepInEx/plugins/UpgradeAvailable/UpgradeAvailable.dll",
+      "sha256": "4c459e88efc2766fa892499be4d954922bf50ac18868c6b19a6409bd4c384f0f"
+    }
+  ],
+  "validation": {
+    "offlineOnly": true,
+    "inGameRegressionVerified": false,
+    "offlineChecksPassed": 89
+  },
+  "build": {
+    "configuration": "Release",
+    "debugMetadata": false
+  }
+}

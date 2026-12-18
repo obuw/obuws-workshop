@@ -1,0 +1,4 @@
+# Preserve the source files' existing bytes and line endings.
+* -text
+*.dll binary
+*.zip binary
