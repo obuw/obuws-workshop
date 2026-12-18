@@ -10,9 +10,9 @@ Feel free to fix problems and submit pull requests.
 
 | Mod | Version | Purpose | Download |
 | --- | --- | --- | --- |
-| [Auto Upgrade](src/AutoUpgrade/README.md) | 0.1.7 | Right-click autocast for wargear upgrades and researches, automatic squad-size wargear upgrades and qualifying free researches. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-auto-upgrade-v0.1.7/DawnOfWarIV-AutoUpgrade-0.1.7.zip) |
-| [Skirmish Memory](src/SkirmishMemory/README.md) | 0.1.1 | Remember solo-skirmish races, CPU slots/difficulties, teams, heroes and map. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-skirmish-memory-v0.1.1/DawnOfWarIV-SkirmishMemory-0.1.1.zip) |
-| [Upgrade Available](src/UpgradeAvailable/README.md) | 0.1.2 | Yellow + on owned unit portraits when a wargear upgrade is available and affordable. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-upgrade-available-v0.1.2/DawnOfWarIV-UpgradeAvailable-0.1.2.zip) |
+| [Auto Upgrade](src/AutoUpgrade/README.md) | 0.1.7 | Right-click autocast for wargear upgrades and researches, automatic squad-size wargear upgrades and qualifying free researches. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-auto-upgrade-v0.1.7/DawnOfWarIV-AutoUpgrade-0.1.7.zip) · [Nexus Mods](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/107) |
+| [Skirmish Memory](src/SkirmishMemory/README.md) | 0.1.1 | Remember solo-skirmish races, CPU slots/difficulties, teams, heroes and map. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-skirmish-memory-v0.1.1/DawnOfWarIV-SkirmishMemory-0.1.1.zip) · [Nexus Mods](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/108) |
+| [Upgrade Available](src/UpgradeAvailable/README.md) | 0.1.2 | Yellow + on owned unit portraits when a wargear upgrade is available and affordable. | [ZIP](https://github.com/obuw/obuws-workshop/releases/download/dow4-upgrade-available-v0.1.2/DawnOfWarIV-UpgradeAvailable-0.1.2.zip) · [Nexus Mods](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/109) |
 
 Each mod has its own [GitHub release](https://github.com/obuw/obuws-workshop/releases), including an install ZIP and SHA256 checksum. Use the ZIP links above; GitHub's automatic source-code archives are for development.
 

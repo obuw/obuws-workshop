@@ -1,5 +1,7 @@
 # Upgrade Available 0.1.2
 
+[Nexus Mods page and download](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/109)
+
 ## Multiplayer compatibility
 
 Single-player only. Upgrade Available is disabled in all multiplayer matches, including co-op and competitive play. Multiplayer compatibility has not been established.

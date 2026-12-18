@@ -1,5 +1,7 @@
 # Skirmish Memory 0.1.1
 
+[Nexus Mods page and download](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/108)
+
 ## Multiplayer compatibility
 
 Solo-skirmish only. Skirmish Memory does not restore settings in multiplayer lobbies. Multiplayer compatibility has not been established.

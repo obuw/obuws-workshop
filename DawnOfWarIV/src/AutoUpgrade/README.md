@@ -1,5 +1,7 @@
 # Auto Upgrade 0.1.7
 
+[Nexus Mods page and download](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/107)
+
 ## Multiplayer compatibility
 
 Single-player only. Auto Upgrade is disabled in all multiplayer matches, including co-op and competitive play. Multiplayer compatibility has not been established.
