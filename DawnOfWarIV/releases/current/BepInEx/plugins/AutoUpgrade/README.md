@@ -1,5 +1,9 @@
 # Auto Upgrade 0.1.7
 
+## Multiplayer compatibility
+
+Single-player only. Auto Upgrade is disabled in all multiplayer matches, including co-op and competitive play. Multiplayer compatibility has not been established.
+
 Right-click a wargear upgrade or research card to toggle its global, persistent automatic purchase preference. Enabled cards use the game's native autocast material. Squad-size wargear upgrades and unambiguous free researches default on. Right-click can disable them individually.
 
 Native construction, technology, conditions, ownership and resource rules still apply. Non-consuming thresholds such as Waaagh are checked but are not spending costs. Automatic choices do not replace equipped items or select between mutually exclusive alternatives without an explicit preference. Paid wargear upgrades and researches are opt-in except default squad-size wargear upgrades.

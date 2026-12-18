@@ -1,5 +1,9 @@
 # Skirmish Memory 0.1.1
 
+## Multiplayer compatibility
+
+Solo-skirmish only. Skirmish Memory does not restore settings in multiplayer lobbies. Multiplayer compatibility has not been established.
+
 Remembers the last solo-skirmish player and CPU races, individual CPU difficulties, teams, hero choices, empty slots and selected map. Settings are stored in `BepInEx/config/SkirmishMemory.settings.json`; the previous file is backed up to `.bak` when it is replaced. General preferences are in `local.dow4.skirmishmemory.cfg`.
 
 On different maps, the player is matched by local-player role and CPU/empty rows by their order. Unsupported races, heroes and teams are skipped. Extra rows keep game defaults.

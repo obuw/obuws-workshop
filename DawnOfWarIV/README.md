@@ -42,7 +42,11 @@ Pure offline tests can run without the game using `test.ps1`. Passing `GameDir` 
 
 Each current plugin checks the SHA256 of `GameAssembly.dll` and stays inactive on an unreviewed game binary. The supported hash is `0106D97FE3C7739F14E26BCB5D4703AD03FABD4F81A66C43904F6BF9B6C25CE8`.
 
-Purchases use normal native commands, ownership, resource and technology checks. Competitive multiplayer support has not been established; the custom purchase/indicator plugins are disabled in multiplayer, and Skirmish Memory applies only to solo skirmish.
+Purchases use normal native commands, ownership, resource and technology checks.
+
+- **Auto Upgrade:** Single-player only. Auto Upgrade is disabled in all multiplayer matches, including co-op and competitive play. Multiplayer compatibility has not been established.
+- **Skirmish Memory:** Solo-skirmish only. Skirmish Memory does not restore settings in multiplayer lobbies. Multiplayer compatibility has not been established.
+- **Upgrade Available:** Single-player only. Upgrade Available is disabled in all multiplayer matches, including co-op and competitive play. Multiplayer compatibility has not been established.
 
 Builds and 89 offline checks pass. Full in-game regression testing is still pending; the plugins are experimental. See [release notes and validation status](CHANGELOG.md). Release hashes are in [manifest.json](releases/current/manifest.json). Public DLLs are built without debug metadata.
 
