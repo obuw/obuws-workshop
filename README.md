@@ -6,6 +6,6 @@ These projects were made by AI. If you don't like that, don't use them. Everythi
 
 ## Projects
 
-- [Dawn of War IV mods](DawnOfWarIV/README.md): Auto Upgrade, Skirmish Memory and Upgrade Available. See the project documentation for supported game versions and installation instructions.
+- [Dawn of War IV mods](DawnOfWarIV/README.md): Auto Upgrade, Skirmish Memory and Upgrade Available. See the project documentation for supported game versions and installation instructions. [Download individual mods](https://github.com/obuw/obuws-workshop/releases).
 
 Custom source and binaries are licensed under [WTFPL version 2](LICENSE). Third-party software retains its own license.
