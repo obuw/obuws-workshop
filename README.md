@@ -1,13 +1,11 @@
 # OVPUB
 
-A collection of public projects.
+A collection of public projects, tools, mods and experiments. Each project lives in its own folder, with its own documentation and compatibility notes.
 
-These mods were made by AI. If you don't like that, don't use them.
+These projects were made by AI. If you don't like that, don't use them. Everything is provided as-is, with **zero support**. Feel free to fix problems and submit pull requests.
 
-They were developed for **Dawn of War IV build 6938.118397** (Unity **6000.3.23f1**). There is **no guarantee they will work with other game versions**. They are provided as-is, with **zero support**.
+## Projects
 
-Feel free to fix problems and submit pull requests.
-
-- [Dawn of War IV mods](DawnOfWarIV/README.md): Auto Upgrade, Skirmish Memory and Upgrade Available.
+- [Dawn of War IV mods](DawnOfWarIV/README.md): Auto Upgrade, Skirmish Memory and Upgrade Available. See the project documentation for supported game versions and installation instructions.
 
 Custom source and binaries are licensed under [WTFPL version 2](LICENSE). Third-party software retains its own license.
