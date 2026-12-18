@@ -2,6 +2,12 @@
 
 Experimental community BepInEx plugins for Windows and game build **6938.118397** (Unity 6000.3.23f1).
 
+These mods were made by AI. If you don't like that, don't use them.
+
+They were developed for **Dawn of War IV build 6938.118397** (Unity **6000.3.23f1**). There is **no guarantee they will work with other game versions**. They are provided as-is, with **zero support**.
+
+Feel free to fix problems and submit pull requests.
+
 | Mod | Version | Purpose |
 | --- | --- | --- |
 | [Auto Upgrade](src/AutoUpgrade/README.md) | 0.1.7 | Right-click autocast for equipment and research, automatic squad-size and qualifying free building upgrades. |
